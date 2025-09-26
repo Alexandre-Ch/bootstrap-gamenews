@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Projeto Bootstrap</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f0f4fa;
+            /* Azul claro suave */
+        }
+    </style>
+    <!-- ...existing code... -->
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-primary mb-5">
+        <div class="container">
+            <!-- Marca / Logo -->
+            <a class="navbar-brand text-white" href="#">GAMES NEWS</a>
+
+            <!-- Botão de colapso (mobile) -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
+                aria-controls="navbarContent" aria-expanded="false" aria-label="Alternar navegação">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Itens do menu -->
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active text-white" aria-current="page" href="#">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#">Sobre</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#">Serviços</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#">Contato</a>
+                    </li>
+                </ul>
+
+                <!-- Exemplo de formulário de busca -->
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Buscar" aria-label="Buscar">
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Carousel de Imagens -->
+    <div id="mainCarousel" class="carousel slide w-50 mx-auto mb-5" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://www.rockstargames.com/VI/_next/static/media/Jason_and_Lucia_02_With_Logos_landscape.93ab5523.jpg"
+                    class="d-block w-100" alt="Slide 1">
+            </div>
+            <div class="carousel-item">
+                <img src="https://i.ytimg.com/vi/v1dBZn6ef_E/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLC91goNtus9b0Ce3DZjiGaPFLgltA"
+                    class="d-block w-100" alt="Slide 2">
+            </div>
+            <div class="carousel-item">
+                <img src="https://xboxwire.thesourcemediaassets.com/sites/8/2025/06/Resident-Evil-Requiem-Grace-Key-Art-01bbcb8c136d8f45d7b6.jpg"
+                    class="d-block w-100" alt="Slide 3">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    <!-- Grid Responsivo com Cards -->
+    <div class="container">
+        <div class="row">
+            <!-- Card 1 -->
+            <div class="col-12 col-md-6 col-lg-4 mb-4">
+                <div class="card h-100">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoDS1aJs_BcIJTKvABGDf04l8PiZ4nNsamyQ&s"
+                        class="card-img-top" alt="Card 1">
+                    <div class="card-body">
+                        <h5 class="card-title">XBOX</h5>
+                        <p class="card-text">
+                            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Reiciendis soluta voluptatum,
+                            ullam itaque, ea, aut amet nihil saepe dolores incidunt velit ex nesciunt adipisci? In
+                            tempora doloremque quod accusamus alias.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="col-12 col-md-6 col-lg-4 mb-4">
+                <div class="card h-100">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/PlayStation_App_Icon.jpg/500px-PlayStation_App_Icon.jpg"
+                        class="card-img-top" alt="Card 2">
+                    <div class="card-body">
+                        <h5 class="card-title">PLAYSTATION</h5>
+                        <p class="card-text">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi harum ipsum optio assumenda
+                            neque? Vitae quia inventore dolore nemo ipsum asperiores, obcaecati facere vero delectus
+                            repellendus eligendi aut illum natus?
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="col-12 col-md-6 col-lg-4 mb-4">
+                <div class="card h-100">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Nintendo_switch_logo.png/500px-Nintendo_switch_logo.png"
+                        class="card-img-top" alt="Card 3">
+                    <div class="card-body">
+                        <h5 class="card-title">NINTENDO</h5>
+                        <p class="card-text">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque modi quod consectetur totam
+                            unde saepe iure natus, illum quasi asperiores dolorum est commodi sit fugiat facilis, ullam
+                            excepturi ipsa placeat!
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer class="bg-dark text-white pt-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <!-- Coluna 1: Sobre -->
+                <div class="col-12 col-md-4 mb-3">
+                    <h5>Sobre Nós</h5>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam voluptatem provident corrupti,..</p>
+                </div>
+
+                <!-- Coluna 2: Links Rápidos -->
+                <div class="col-6 col-md-2 mb-3">
+                    <h5>Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white text-decoration-none">Blog</a></li>
+                    </ul>
+                </div>
+
+                <!-- Coluna 3: Contato -->
+                <div class="col-6 col-md-3 mb-3">
+                    <h5>Contato</h5>
+                    <ul class="list-unstyled">
+                        <li>Email: contato@empresa.com</li>
+                    </ul>
+                </div>
+
+                <!-- Coluna 4: Redes Sociais -->
+                <div class="col-12 col-md-3 mb-3">
+                    <h5>Siga-nos</h5>
+                    <a href="#" class="text-white me-3">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+                    <a href="#" class="text-white me-3">
+                        <i class="bi bi-twitter"></i>
+                    </a>
+                    <a href="#" class="text-white">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+                </div>
+            </div>
+            <!-- Direitos Autorais -->
+            <div class="text-center py-3 border-top border-secondary">
+                © <span id="year"></span> GAMES NEWS. Todos os direitos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script para ano automático -->
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
